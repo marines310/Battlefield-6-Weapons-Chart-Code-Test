@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Battlefield 6 Weapon Stats Chart</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="header">
+            <h1>Battlefield 6 Weapon Stats</h1>
+            <p class="subtitle">Interactive weapon statistics and comparison tool</p>
+            <div class="header-actions">
+                <button id="exportCsvBtn" class="btn btn-secondary">
+                    <span class="icon">📊</span> Export to CSV
+                </button>
+                <span class="last-updated" id="lastUpdated"></span>
+            </div>
+        </header>
+
+        <!-- Navigation Tabs -->
+        <nav class="tabs">
+            <button class="tab active" data-tab="stats">Weapon Stats</button>
+            <button class="tab" data-tab="compare">Compare Weapons</button>
+            <button class="tab" data-tab="attachments">Attachment Builder</button>
+            <button class="tab" data-tab="charts">Visual Charts</button>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Stats Tab -->
+            <section id="stats-tab" class="tab-content active">
+                <!-- Filters -->
+                <div class="filters">
+                    <div class="filter-group">
+                        <label for="categoryFilter">Category</label>
+                        <select id="categoryFilter">
+                            <option value="all">All Categories</option>
+                            <option value="Assault Rifle">Assault Rifles</option>
+                            <option value="Carbine">Carbines</option>
+                            <option value="SMG">SMGs</option>
+                            <option value="LMG">LMGs</option>
+                            <option value="DMR">DMRs</option>
+                            <option value="Sniper Rifle">Sniper Rifles</option>
+                            <option value="Shotgun">Shotguns</option>
+                            <option value="Pistol">Pistols</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="sortBy">Sort By</label>
+                        <select id="sortBy">
+                            <option value="name">Name</option>
+                            <option value="damage">Damage</option>
+                            <option value="rateOfFire">Rate of Fire</option>
+                            <option value="ttk0m">TTK (0m)</option>
+                            <option value="velocity">Bullet Velocity</option>
+                            <option value="magazineSize">Magazine Size</option>
+                            <option value="unlockLevel">Unlock Level</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="searchWeapon">Search</label>
+                        <input type="text" id="searchWeapon" placeholder="Search weapons...">
+                    </div>
+                </div>
+
+                <!-- Weapon Table -->
+                <div class="table-container">
+                    <table id="weaponTable" class="weapon-table">
+                        <thead>
+                            <tr>
+                                <th data-sort="name">Name <span class="sort-icon"></span></th>
+                                <th data-sort="category">Category <span class="sort-icon"></span></th>
+                                <th data-sort="damage">Damage <span class="sort-icon"></span></th>
+                                <th data-sort="rateOfFire">RPM <span class="sort-icon"></span></th>
+                                <th data-sort="magazineSize">Mag <span class="sort-icon"></span></th>
+                                <th data-sort="ttk0m">TTK 0m <span class="sort-icon"></span></th>
+                                <th data-sort="ttk20m">TTK 20m <span class="sort-icon"></span></th>
+                                <th data-sort="velocity">Velocity <span class="sort-icon"></span></th>
+                                <th data-sort="reloadTactical">Reload <span class="sort-icon"></span></th>
+                                <th data-sort="unlockLevel">Unlock <span class="sort-icon"></span></th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="weaponTableBody">
+                            <!-- Populated by JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Compare Tab -->
+            <section id="compare-tab" class="tab-content">
+                <div class="compare-container">
+                    <div class="compare-selectors">
+                        <div class="compare-weapon">
+                            <h3>Weapon 1</h3>
+                            <select id="weapon1Select" class="weapon-select">
+                                <option value="">Select a weapon...</option>
+                            </select>
+                        </div>
+                        <div class="compare-vs">VS</div>
+                        <div class="compare-weapon">
+                            <h3>Weapon 2</h3>
+                            <select id="weapon2Select" class="weapon-select">
+                                <option value="">Select a weapon...</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div id="comparisonResults" class="comparison-results">
+                        <!-- Populated by JavaScript -->
+                    </div>
+
+                    <div class="comparison-chart-container">
+                        <canvas id="comparisonRadar"></canvas>
+                    </div>
+
+                    <div class="ttk-comparison">
+                        <h3>Time to Kill Comparison</h3>
+                        <canvas id="ttkChart"></canvas>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Attachments Tab -->
+            <section id="attachments-tab" class="tab-content">
+                <div class="attachment-builder">
+                    <div class="builder-header">
+                        <div class="weapon-selector">
+                            <label for="attachmentWeaponSelect">Select Weapon</label>
+                            <select id="attachmentWeaponSelect">
+                                <option value="">Choose a weapon...</option>
+                            </select>
+                        </div>
+                        <div class="points-display">
+                            <span class="points-label">Points Used:</span>
+                            <span id="pointsUsed" class="points-value">0</span>
+                            <span class="points-separator">/</span>
+                            <span id="maxPoints" class="points-max">100</span>
+                        </div>
+                    </div>
+
+                    <div class="builder-content">
+                        <div class="attachment-slots" id="attachmentSlots">
+                            <!-- Populated by JavaScript -->
+                        </div>
+
+                        <div class="stat-preview">
+                            <h3>Modified Stats</h3>
+                            <div id="modifiedStats" class="modified-stats">
+                                <p class="placeholder">Select a weapon to see stats</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="attachment-list-section">
+                        <h3>All Attachments</h3>
+                        <div class="attachment-category-filter">
+                            <button class="att-filter-btn active" data-slot="all">All</button>
+                            <button class="att-filter-btn" data-slot="optic">Optics</button>
+                            <button class="att-filter-btn" data-slot="muzzle">Muzzles</button>
+                            <button class="att-filter-btn" data-slot="barrel">Barrels</button>
+                            <button class="att-filter-btn" data-slot="underbarrel">Underbarrel</button>
+                            <button class="att-filter-btn" data-slot="magazine">Magazines</button>
+                            <button class="att-filter-btn" data-slot="ammunition">Ammunition</button>
+                            <button class="att-filter-btn" data-slot="laser">Lasers</button>
+                        </div>
+                        <div id="attachmentList" class="attachment-list">
+                            <!-- Populated by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Charts Tab -->
+            <section id="charts-tab" class="tab-content">
+                <div class="charts-container">
+                    <div class="chart-section">
+                        <h3>Damage vs Rate of Fire</h3>
+                        <canvas id="damageRpmChart"></canvas>
+                    </div>
+                    <div class="chart-section">
+                        <h3>TTK by Range (All Weapons)</h3>
+                        <canvas id="ttkRangeChart"></canvas>
+                    </div>
+                    <div class="chart-section">
+                        <h3>Bullet Velocity by Category</h3>
+                        <canvas id="velocityChart"></canvas>
+                    </div>
+                    <div class="chart-section">
+                        <h3>Magazine Size vs Reload Time</h3>
+                        <canvas id="magReloadChart"></canvas>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Weapon Detail Modal -->
+        <div id="weaponModal" class="modal">
+            <div class="modal-content">
+                <span class="close-modal">&times;</span>
+                <div id="modalContent">
+                    <!-- Populated by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/data-loader.js"></script>
+    <script src="js/weapon-table.js"></script>
+    <script src="js/comparison.js"></script>
+    <script src="js/attachment-builder.js"></script>
+    <script src="js/charts.js"></script>
+    <script src="js/export.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

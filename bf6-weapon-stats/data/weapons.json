@@ -1,0 +1,2149 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "lastUpdated": "2026-02-03",
+    "dataSource": "Compiled from sym.gg, bf6_guns GitHub, and community sources",
+    "game": "Battlefield 6",
+    "notes": "TBD values indicate data not yet collected"
+  },
+  "weapons": [
+    {
+      "id": "m240l",
+      "name": "M240L",
+      "category": "LMG",
+      "unlockLevel": 1,
+      "stats": {
+        "damage": {
+          "base": 28,
+          "minDamage": 22,
+          "headshotMultiplier": 1.34,
+          "dropoffStart": 10,
+          "dropoffEnd": 50
+        },
+        "bulletsToKill": {
+          "0m": 3,
+          "20m": 3,
+          "35m": 4,
+          "75m": 4
+        },
+        "timeToKill": {
+          "0m": 200,
+          "20m": 232,
+          "35m": 356,
+          "75m": 419
+        },
+        "rateOfFire": 600,
+        "magazineSize": 100,
+        "reloadTime": {
+          "tactical": 5.2,
+          "empty": 6.8
+        },
+        "bulletVelocity": 630,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical",
+        "accuracy": {
+          "burst": 0.94,
+          "closeQuarters": 0.97,
+          "longRange": 0.91
+        },
+        "mobility": 35,
+        "control": 55,
+        "precision": 60
+      },
+      "attachments": {
+        "unlocks": [
+          {"level": 1, "slot": "optic", "name": "Iron Sights", "pointCost": 0},
+          {"level": 2, "slot": "optic", "name": "Red Dot Sight", "pointCost": 10},
+          {"level": 5, "slot": "underbarrel", "name": "Vertical Grip", "pointCost": 35},
+          {"level": 8, "slot": "muzzle", "name": "Compensator", "pointCost": 20},
+          {"level": 12, "slot": "barrel", "name": "Extended Barrel", "pointCost": 30},
+          {"level": 15, "slot": "magazine", "name": "Extended Mag", "pointCost": 25}
+        ]
+      }
+    },
+    {
+      "id": "tr7",
+      "name": "TR-7",
+      "category": "Assault Rifle",
+      "unlockLevel": 1,
+      "stats": {
+        "damage": {
+          "base": 30,
+          "minDamage": 22,
+          "headshotMultiplier": 1.34,
+          "dropoffStart": 8,
+          "dropoffEnd": 45
+        },
+        "bulletsToKill": {
+          "0m": 3,
+          "20m": 3,
+          "35m": 4,
+          "75m": 4
+        },
+        "timeToKill": {
+          "0m": 167,
+          "20m": 198,
+          "35m": 304,
+          "75m": 366
+        },
+        "rateOfFire": 720,
+        "magazineSize": 30,
+        "reloadTime": {
+          "tactical": 2.1,
+          "empty": 2.8
+        },
+        "bulletVelocity": 648,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical-right",
+        "accuracy": {
+          "burst": 0.60,
+          "closeQuarters": 0.78,
+          "longRange": 0.47
+        },
+        "mobility": 50,
+        "control": 48,
+        "precision": 55
+      },
+      "attachments": {
+        "unlocks": [
+          {"level": 1, "slot": "optic", "name": "Iron Sights", "pointCost": 0},
+          {"level": 3, "slot": "optic", "name": "Red Dot Sight", "pointCost": 10},
+          {"level": 6, "slot": "underbarrel", "name": "Vertical Grip", "pointCost": 35},
+          {"level": 9, "slot": "muzzle", "name": "Compensator", "pointCost": 20},
+          {"level": 12, "slot": "barrel", "name": "Extended Barrel", "pointCost": 30},
+          {"level": 15, "slot": "magazine", "name": "Extended Mag", "pointCost": 20}
+        ]
+      }
+    },
+    {
+      "id": "m123k",
+      "name": "M123K",
+      "category": "LMG",
+      "unlockLevel": 8,
+      "stats": {
+        "damage": {
+          "base": 24,
+          "minDamage": 19,
+          "headshotMultiplier": 1.34,
+          "dropoffStart": 12,
+          "dropoffEnd": 55
+        },
+        "bulletsToKill": {
+          "0m": 4,
+          "20m": 4,
+          "35m": 5,
+          "75m": 5
+        },
+        "timeToKill": {
+          "0m": 217,
+          "20m": 247,
+          "35m": 341,
+          "75m": 401
+        },
+        "rateOfFire": 830,
+        "magazineSize": 100,
+        "reloadTime": {
+          "tactical": 5.5,
+          "empty": 7.2
+        },
+        "bulletVelocity": 670,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical",
+        "accuracy": {
+          "burst": 0.89,
+          "closeQuarters": 0.95,
+          "longRange": 0.83
+        },
+        "mobility": 32,
+        "control": 58,
+        "precision": 62
+      },
+      "attachments": {
+        "unlocks": [
+          {"level": 1, "slot": "optic", "name": "Iron Sights", "pointCost": 0},
+          {"level": 10, "slot": "optic", "name": "Red Dot Sight", "pointCost": 10},
+          {"level": 14, "slot": "underbarrel", "name": "Vertical Grip", "pointCost": 35},
+          {"level": 18, "slot": "muzzle", "name": "Compensator", "pointCost": 20}
+        ]
+      }
+    },
+    {
+      "id": "m60",
+      "name": "M/60",
+      "category": "LMG",
+      "unlockLevel": 15,
+      "stats": {
+        "damage": {
+          "base": 30,
+          "minDamage": 22,
+          "headshotMultiplier": 1.34,
+          "dropoffStart": 15,
+          "dropoffEnd": 60
+        },
+        "bulletsToKill": {
+          "0m": 3,
+          "20m": 3,
+          "35m": 4,
+          "75m": 4
+        },
+        "timeToKill": {
+          "0m": 233,
+          "20m": 261,
+          "35m": 399,
+          "75m": 454
+        },
+        "rateOfFire": 514,
+        "magazineSize": 100,
+        "reloadTime": {
+          "tactical": 6.0,
+          "empty": 7.5
+        },
+        "bulletVelocity": 720,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical",
+        "accuracy": {
+          "burst": 1.00,
+          "closeQuarters": 1.00,
+          "longRange": 1.00
+        },
+        "mobility": 30,
+        "control": 70,
+        "precision": 72
+      },
+      "attachments": {
+        "unlocks": [
+          {"level": 1, "slot": "optic", "name": "Iron Sights", "pointCost": 0},
+          {"level": 17, "slot": "optic", "name": "Red Dot Sight", "pointCost": 10},
+          {"level": 20, "slot": "underbarrel", "name": "Vertical Grip", "pointCost": 35}
+        ]
+      }
+    },
+    {
+      "id": "drs_iar",
+      "name": "DRS-IAR",
+      "category": "LMG",
+      "unlockLevel": 22,
+      "stats": {
+        "damage": {
+          "base": 24,
+          "minDamage": 19,
+          "headshotMultiplier": 1.34,
+          "dropoffStart": 12,
+          "dropoffEnd": 55
+        },
+        "bulletsToKill": {
+          "0m": 4,
+          "20m": 4,
+          "35m": 5,
+          "75m": 5
+        },
+        "timeToKill": {
+          "0m": 233,
+          "20m": 261,
+          "35m": 360,
+          "75m": 415
+        },
+        "rateOfFire": 771,
+        "magazineSize": 75,
+        "reloadTime": {
+          "tactical": 4.8,
+          "empty": 6.2
+        },
+        "bulletVelocity": 720,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical",
+        "accuracy": {
+          "burst": 0.91,
+          "closeQuarters": 0.96,
+          "longRange": 0.86
+        },
+        "mobility": 38,
+        "control": 60,
+        "precision": 65
+      },
+      "attachments": {
+        "unlocks": []
+      }
+    },
+    {
+      "id": "ak4d",
+      "name": "AK4D",
+      "category": "Assault Rifle",
+      "unlockLevel": 5,
+      "stats": {
+        "damage": {
+          "base": 30,
+          "minDamage": 22,
+          "headshotMultiplier": 1.34,
+          "dropoffStart": 10,
+          "dropoffEnd": 50
+        },
+        "bulletsToKill": {
+          "0m": 3,
+          "20m": 3,
+          "35m": 4,
+          "75m": 4
+        },
+        "timeToKill": {
+          "0m": 233,
+          "20m": 261,
+          "35m": 399,
+          "75m": 454
+        },
+        "rateOfFire": 514,
+        "magazineSize": 20,
+        "reloadTime": {
+          "tactical": 2.18,
+          "empty": 2.9
+        },
+        "bulletVelocity": 720,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical-right",
+        "accuracy": {
+          "burst": 0.88,
+          "closeQuarters": 0.94,
+          "longRange": 0.82
+        },
+        "mobility": 38,
+        "control": 51,
+        "precision": 58
+      },
+      "attachments": {
+        "unlocks": []
+      }
+    },
+    {
+      "id": "l110",
+      "name": "L110",
+      "category": "LMG",
+      "unlockLevel": 28,
+      "stats": {
+        "damage": {
+          "base": 24,
+          "minDamage": 19,
+          "headshotMultiplier": 1.34,
+          "dropoffStart": 12,
+          "dropoffEnd": 55
+        },
+        "bulletsToKill": {
+          "0m": 4,
+          "20m": 4,
+          "35m": 5,
+          "75m": 5
+        },
+        "timeToKill": {
+          "0m": 250,
+          "20m": 276,
+          "35m": 378,
+          "75m": 429
+        },
+        "rateOfFire": 719,
+        "magazineSize": 100,
+        "reloadTime": {
+          "tactical": 5.0,
+          "empty": 6.5
+        },
+        "bulletVelocity": 780,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical",
+        "accuracy": {
+          "burst": 0.93,
+          "closeQuarters": 0.97,
+          "longRange": 0.90
+        },
+        "mobility": 33,
+        "control": 62,
+        "precision": 68
+      },
+      "attachments": {
+        "unlocks": []
+      }
+    },
+    {
+      "id": "b36a4",
+      "name": "B36A4",
+      "category": "Assault Rifle",
+      "unlockLevel": 12,
+      "stats": {
+        "damage": {
+          "base": 24,
+          "minDamage": 19,
+          "headshotMultiplier": 1.34,
+          "dropoffStart": 10,
+          "dropoffEnd": 50
+        },
+        "bulletsToKill": {
+          "0m": 4,
+          "20m": 4,
+          "35m": 5,
+          "75m": 5
+        },
+        "timeToKill": {
+          "0m": 250,
+          "20m": 276,
+          "35m": 378,
+          "75m": 429
+        },
+        "rateOfFire": 720,
+        "magazineSize": 30,
+        "reloadTime": {
+          "tactical": 2.38,
+          "empty": 3.1
+        },
+        "bulletVelocity": 975,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical",
+        "accuracy": {
+          "burst": 0.91,
+          "closeQuarters": 0.96,
+          "longRange": 0.86
+        },
+        "mobility": 54,
+        "control": 55,
+        "precision": 62
+      },
+      "attachments": {
+        "unlocks": []
+      }
+    },
+    {
+      "id": "scw10",
+      "name": "SCW-10",
+      "category": "SMG",
+      "unlockLevel": 3,
+      "stats": {
+        "damage": {
+          "base": 28,
+          "minDamage": 15,
+          "headshotMultiplier": 1.34,
+          "dropoffStart": 6,
+          "dropoffEnd": 35
+        },
+        "bulletsToKill": {
+          "0m": 3,
+          "20m": 4,
+          "35m": 5,
+          "75m": 6
+        },
+        "timeToKill": {
+          "0m": 150,
+          "20m": 272,
+          "35m": 382,
+          "75m": 550
+        },
+        "rateOfFire": 800,
+        "magazineSize": 30,
+        "reloadTime": {
+          "tactical": 1.8,
+          "empty": 2.4
+        },
+        "bulletVelocity": 428,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical-left",
+        "accuracy": {
+          "burst": 0.84,
+          "closeQuarters": 0.92,
+          "longRange": 0.77
+        },
+        "mobility": 65,
+        "control": 52,
+        "precision": 48
+      },
+      "attachments": {
+        "unlocks": []
+      }
+    },
+    {
+      "id": "kv9",
+      "name": "KV9",
+      "category": "SMG",
+      "unlockLevel": 10,
+      "stats": {
+        "damage": {
+          "base": 22,
+          "minDamage": 13,
+          "headshotMultiplier": 1.34,
+          "dropoffStart": 5,
+          "dropoffEnd": 30
+        },
+        "bulletsToKill": {
+          "0m": 4,
+          "20m": 5,
+          "35m": 6,
+          "75m": 7
+        },
+        "timeToKill": {
+          "0m": 167,
+          "20m": 280,
+          "35m": 378,
+          "75m": 549
+        },
+        "rateOfFire": 1080,
+        "magazineSize": 27,
+        "reloadTime": {
+          "tactical": 1.6,
+          "empty": 2.2
+        },
+        "bulletVelocity": 348,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical",
+        "accuracy": {
+          "burst": 0.85,
+          "closeQuarters": 0.93,
+          "longRange": 0.79
+        },
+        "mobility": 70,
+        "control": 45,
+        "precision": 42
+      },
+      "attachments": {
+        "unlocks": []
+      }
+    },
+    {
+      "id": "m250",
+      "name": "M250",
+      "category": "LMG",
+      "unlockLevel": 35,
+      "stats": {
+        "damage": {
+          "base": 24,
+          "minDamage": 22,
+          "headshotMultiplier": 1.34,
+          "dropoffStart": 20,
+          "dropoffEnd": 75
+        },
+        "bulletsToKill": {
+          "0m": 4,
+          "20m": 4,
+          "35m": 4,
+          "75m": 4
+        },
+        "timeToKill": {
+          "0m": 267,
+          "20m": 293,
+          "35m": 313,
+          "75m": 365
+        },
+        "rateOfFire": 675,
+        "magazineSize": 100,
+        "reloadTime": {
+          "tactical": 5.5,
+          "empty": 7.0
+        },
+        "bulletVelocity": 760,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical",
+        "accuracy": {
+          "burst": 0.89,
+          "closeQuarters": 0.95,
+          "longRange": 0.83
+        },
+        "mobility": 32,
+        "control": 65,
+        "precision": 70
+      },
+      "attachments": {
+        "unlocks": []
+      }
+    },
+    {
+      "id": "l85a3",
+      "name": "L85A3",
+      "category": "Assault Rifle",
+      "unlockLevel": 18,
+      "stats": {
+        "damage": {
+          "base": 24,
+          "minDamage": 19,
+          "headshotMultiplier": 1.34,
+          "dropoffStart": 12,
+          "dropoffEnd": 55
+        },
+        "bulletsToKill": {
+          "0m": 4,
+          "20m": 4,
+          "35m": 5,
+          "75m": 5
+        },
+        "timeToKill": {
+          "0m": 283,
+          "20m": 308,
+          "35m": 421,
+          "75m": 470
+        },
+        "rateOfFire": 635,
+        "magazineSize": 30,
+        "reloadTime": {
+          "tactical": 2.2,
+          "empty": 2.9
+        },
+        "bulletVelocity": 814,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical",
+        "accuracy": {
+          "burst": 0.91,
+          "closeQuarters": 0.96,
+          "longRange": 0.86
+        },
+        "mobility": 48,
+        "control": 62,
+        "precision": 68
+      },
+      "attachments": {
+        "unlocks": []
+      }
+    },
+    {
+      "id": "nvo228e",
+      "name": "NVO-228E",
+      "category": "Assault Rifle",
+      "unlockLevel": 1,
+      "stats": {
+        "damage": {
+          "base": 33,
+          "minDamage": 19,
+          "headshotMultiplier": 1.34,
+          "dropoffStart": 9.5,
+          "dropoffEnd": 45
+        },
+        "bulletsToKill": {
+          "0m": 3,
+          "20m": 4,
+          "35m": 5,
+          "75m": 5
+        },
+        "timeToKill": {
+          "0m": 183,
+          "20m": 305,
+          "35m": 419,
+          "75m": 479
+        },
+        "rateOfFire": 654,
+        "magazineSize": 20,
+        "reloadTime": {
+          "tactical": 2.0,
+          "empty": 2.7
+        },
+        "bulletVelocity": 671,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical-right",
+        "accuracy": {
+          "burst": 0.89,
+          "closeQuarters": 0.95,
+          "longRange": 0.83
+        },
+        "mobility": 52,
+        "control": 48,
+        "precision": 55
+      },
+      "attachments": {
+        "unlocks": []
+      }
+    },
+    {
+      "id": "m433",
+      "name": "M433",
+      "category": "Assault Rifle",
+      "unlockLevel": 1,
+      "stats": {
+        "damage": {
+          "base": 24,
+          "minDamage": 19,
+          "headshotMultiplier": 1.34,
+          "dropoffStart": 10,
+          "dropoffEnd": 50
+        },
+        "bulletsToKill": {
+          "0m": 4,
+          "20m": 4,
+          "35m": 5,
+          "75m": 5
+        },
+        "timeToKill": {
+          "0m": 217,
+          "20m": 247,
+          "35m": 341,
+          "75m": 401
+        },
+        "rateOfFire": 830,
+        "magazineSize": 30,
+        "reloadTime": {
+          "tactical": 2.1,
+          "empty": 2.8
+        },
+        "bulletVelocity": 670,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical",
+        "accuracy": {
+          "burst": 0.57,
+          "closeQuarters": 0.75,
+          "longRange": 0.43
+        },
+        "mobility": 55,
+        "control": 42,
+        "precision": 48
+      },
+      "attachments": {
+        "unlocks": []
+      }
+    },
+    {
+      "id": "sg53r",
+      "name": "SG 553R",
+      "category": "Carbine",
+      "unlockLevel": 8,
+      "stats": {
+        "damage": {
+          "base": 28,
+          "minDamage": 15,
+          "headshotMultiplier": 1.34,
+          "dropoffStart": 8,
+          "dropoffEnd": 40
+        },
+        "bulletsToKill": {
+          "0m": 3,
+          "20m": 4,
+          "35m": 5,
+          "75m": 6
+        },
+        "timeToKill": {
+          "0m": 167,
+          "20m": 289,
+          "35m": 401,
+          "75m": 561
+        },
+        "rateOfFire": 720,
+        "magazineSize": 30,
+        "reloadTime": {
+          "tactical": 2.0,
+          "empty": 2.6
+        },
+        "bulletVelocity": 519,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical-right",
+        "accuracy": {
+          "burst": 0.75,
+          "closeQuarters": 0.88,
+          "longRange": 0.65
+        },
+        "mobility": 58,
+        "control": 50,
+        "precision": 52
+      },
+      "attachments": {
+        "unlocks": []
+      }
+    },
+    {
+      "id": "sor556mk2",
+      "name": "SOR-556 MK2",
+      "category": "Assault Rifle",
+      "unlockLevel": 25,
+      "stats": {
+        "damage": {
+          "base": 24,
+          "minDamage": 19,
+          "headshotMultiplier": 1.34,
+          "dropoffStart": 15,
+          "dropoffEnd": 60
+        },
+        "bulletsToKill": {
+          "0m": 4,
+          "20m": 4,
+          "35m": 5,
+          "75m": 5
+        },
+        "timeToKill": {
+          "0m": 317,
+          "20m": 342,
+          "35m": 466,
+          "75m": 516
+        },
+        "rateOfFire": 568,
+        "magazineSize": 30,
+        "reloadTime": {
+          "tactical": 2.3,
+          "empty": 3.0
+        },
+        "bulletVelocity": 800,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical",
+        "accuracy": {
+          "burst": 1.00,
+          "closeQuarters": 1.00,
+          "longRange": 1.00
+        },
+        "mobility": 50,
+        "control": 72,
+        "precision": 78
+      },
+      "attachments": {
+        "unlocks": []
+      }
+    },
+    {
+      "id": "kord6p67",
+      "name": "KORD 6P67",
+      "category": "Assault Rifle",
+      "unlockLevel": 30,
+      "stats": {
+        "damage": {
+          "base": 20,
+          "minDamage": 16,
+          "headshotMultiplier": 1.34,
+          "dropoffStart": 10,
+          "dropoffEnd": 50
+        },
+        "bulletsToKill": {
+          "0m": 5,
+          "20m": 5,
+          "35m": 6,
+          "75m": 6
+        },
+        "timeToKill": {
+          "0m": 267,
+          "20m": 293,
+          "35m": 379,
+          "75m": 432
+        },
+        "rateOfFire": 900,
+        "magazineSize": 40,
+        "reloadTime": {
+          "tactical": 2.45,
+          "empty": 3.2
+        },
+        "bulletVelocity": 760,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical",
+        "accuracy": {
+          "burst": 0.71,
+          "closeQuarters": 0.85,
+          "longRange": 0.60
+        },
+        "mobility": 50,
+        "control": 65,
+        "precision": 58
+      },
+      "attachments": {
+        "unlocks": []
+      }
+    },
+    {
+      "id": "sgx",
+      "name": "SGX",
+      "category": "SMG",
+      "unlockLevel": 1,
+      "stats": {
+        "damage": {
+          "base": 22,
+          "minDamage": 13,
+          "headshotMultiplier": 1.34,
+          "dropoffStart": 6,
+          "dropoffEnd": 32
+        },
+        "bulletsToKill": {
+          "0m": 4,
+          "20m": 5,
+          "35m": 6,
+          "75m": 7
+        },
+        "timeToKill": {
+          "0m": 217,
+          "20m": 339,
+          "35m": 449,
+          "75m": 620
+        },
+        "rateOfFire": 830,
+        "magazineSize": 30,
+        "reloadTime": {
+          "tactical": 1.7,
+          "empty": 2.3
+        },
+        "bulletVelocity": 402,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical",
+        "accuracy": {
+          "burst": 0.94,
+          "closeQuarters": 0.97,
+          "longRange": 0.92
+        },
+        "mobility": 68,
+        "control": 55,
+        "precision": 50
+      },
+      "attachments": {
+        "unlocks": []
+      }
+    },
+    {
+      "id": "rpkm",
+      "name": "RPKM",
+      "category": "LMG",
+      "unlockLevel": 40,
+      "stats": {
+        "damage": {
+          "base": 30,
+          "minDamage": 19,
+          "headshotMultiplier": 1.34,
+          "dropoffStart": 10,
+          "dropoffEnd": 45
+        },
+        "bulletsToKill": {
+          "0m": 3,
+          "20m": 4,
+          "35m": 5,
+          "75m": 5
+        },
+        "timeToKill": {
+          "0m": 217,
+          "20m": 355,
+          "35m": 486,
+          "75m": 546
+        },
+        "rateOfFire": 553,
+        "magazineSize": 45,
+        "reloadTime": {
+          "tactical": 3.5,
+          "empty": 4.5
+        },
+        "bulletVelocity": 670,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical-right",
+        "accuracy": {
+          "burst": 1.00,
+          "closeQuarters": 1.00,
+          "longRange": 1.00
+        },
+        "mobility": 40,
+        "control": 68,
+        "precision": 72
+      },
+      "attachments": {
+        "unlocks": []
+      }
+    },
+    {
+      "id": "pw7a2",
+      "name": "PW7A2",
+      "category": "SMG",
+      "unlockLevel": 15,
+      "stats": {
+        "damage": {
+          "base": 17,
+          "minDamage": 14,
+          "headshotMultiplier": 1.34,
+          "dropoffStart": 8,
+          "dropoffEnd": 40
+        },
+        "bulletsToKill": {
+          "0m": 6,
+          "20m": 6,
+          "35m": 7,
+          "75m": 7
+        },
+        "timeToKill": {
+          "0m": 317,
+          "20m": 350,
+          "35m": 438,
+          "75m": 505
+        },
+        "rateOfFire": 947,
+        "magazineSize": 50,
+        "reloadTime": {
+          "tactical": 2.2,
+          "empty": 2.9
+        },
+        "bulletVelocity": 600,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical",
+        "accuracy": {
+          "burst": 0.95,
+          "closeQuarters": 0.98,
+          "longRange": 0.93
+        },
+        "mobility": 62,
+        "control": 58,
+        "precision": 55
+      },
+      "attachments": {
+        "unlocks": []
+      }
+    },
+    {
+      "id": "pw5a3",
+      "name": "PW5A3",
+      "category": "SMG",
+      "unlockLevel": 20,
+      "stats": {
+        "damage": {
+          "base": 22,
+          "minDamage": 13,
+          "headshotMultiplier": 1.34,
+          "dropoffStart": 6,
+          "dropoffEnd": 32
+        },
+        "bulletsToKill": {
+          "0m": 4,
+          "20m": 5,
+          "35m": 6,
+          "75m": 7
+        },
+        "timeToKill": {
+          "0m": 233,
+          "20m": 358,
+          "35m": 470,
+          "75m": 641
+        },
+        "rateOfFire": 771,
+        "magazineSize": 30,
+        "reloadTime": {
+          "tactical": 1.8,
+          "empty": 2.4
+        },
+        "bulletVelocity": 432,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical",
+        "accuracy": {
+          "burst": 0.94,
+          "closeQuarters": 0.97,
+          "longRange": 0.92
+        },
+        "mobility": 65,
+        "control": 60,
+        "precision": 55
+      },
+      "attachments": {
+        "unlocks": []
+      }
+    },
+    {
+      "id": "kts100mk8",
+      "name": "KTS100 MK8",
+      "category": "LMG",
+      "unlockLevel": 45,
+      "stats": {
+        "damage": {
+          "base": 24,
+          "minDamage": 19,
+          "headshotMultiplier": 1.34,
+          "dropoffStart": 15,
+          "dropoffEnd": 65
+        },
+        "bulletsToKill": {
+          "0m": 4,
+          "20m": 4,
+          "35m": 5,
+          "75m": 5
+        },
+        "timeToKill": {
+          "0m": 350,
+          "20m": 374,
+          "35m": 509,
+          "75m": 556
+        },
+        "rateOfFire": 514,
+        "magazineSize": 100,
+        "reloadTime": {
+          "tactical": 6.0,
+          "empty": 7.8
+        },
+        "bulletVelocity": 840,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical",
+        "accuracy": {
+          "burst": 1.00,
+          "closeQuarters": 1.00,
+          "longRange": 1.00
+        },
+        "mobility": 28,
+        "control": 75,
+        "precision": 80
+      },
+      "attachments": {
+        "unlocks": []
+      }
+    },
+    {
+      "id": "m4a1",
+      "name": "M4A1",
+      "category": "Carbine",
+      "unlockLevel": 1,
+      "stats": {
+        "damage": {
+          "base": 22,
+          "minDamage": 15,
+          "headshotMultiplier": 1.34,
+          "dropoffStart": 8,
+          "dropoffEnd": 40
+        },
+        "bulletsToKill": {
+          "0m": 4,
+          "20m": 5,
+          "35m": 6,
+          "75m": 6
+        },
+        "timeToKill": {
+          "0m": 200,
+          "20m": 298,
+          "35m": 389,
+          "75m": 452
+        },
+        "rateOfFire": 900,
+        "magazineSize": 30,
+        "reloadTime": {
+          "tactical": 1.9,
+          "empty": 2.5
+        },
+        "bulletVelocity": 630,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical",
+        "accuracy": {
+          "burst": 0.60,
+          "closeQuarters": 0.78,
+          "longRange": 0.46
+        },
+        "mobility": 60,
+        "control": 48,
+        "precision": 50
+      },
+      "attachments": {
+        "unlocks": []
+      }
+    },
+    {
+      "id": "m417a2",
+      "name": "M417 A2",
+      "category": "Carbine",
+      "unlockLevel": 12,
+      "stats": {
+        "damage": {
+          "base": 33,
+          "minDamage": 19,
+          "headshotMultiplier": 1.34,
+          "dropoffStart": 10,
+          "dropoffEnd": 50
+        },
+        "bulletsToKill": {
+          "0m": 3,
+          "20m": 4,
+          "35m": 5,
+          "75m": 5
+        },
+        "timeToKill": {
+          "0m": 183,
+          "20m": 309,
+          "35m": 425,
+          "75m": 492
+        },
+        "rateOfFire": 654,
+        "magazineSize": 20,
+        "reloadTime": {
+          "tactical": 2.1,
+          "empty": 2.8
+        },
+        "bulletVelocity": 600,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical-right",
+        "accuracy": {
+          "burst": 0.64,
+          "closeQuarters": 0.80,
+          "longRange": 0.51
+        },
+        "mobility": 55,
+        "control": 52,
+        "precision": 58
+      },
+      "attachments": {
+        "unlocks": []
+      }
+    },
+    {
+      "id": "grtbc",
+      "name": "GRT-BC",
+      "category": "Carbine",
+      "unlockLevel": 18,
+      "stats": {
+        "damage": {
+          "base": 22,
+          "minDamage": 15,
+          "headshotMultiplier": 1.34,
+          "dropoffStart": 8,
+          "dropoffEnd": 40
+        },
+        "bulletsToKill": {
+          "0m": 4,
+          "20m": 5,
+          "35m": 6,
+          "75m": 6
+        },
+        "timeToKill": {
+          "0m": 217,
+          "20m": 321,
+          "35m": 418,
+          "75m": 482
+        },
+        "rateOfFire": 830,
+        "magazineSize": 30,
+        "reloadTime": {
+          "tactical": 2.0,
+          "empty": 2.6
+        },
+        "bulletVelocity": 624,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical",
+        "accuracy": {
+          "burst": 0.65,
+          "closeQuarters": 0.82,
+          "longRange": 0.53
+        },
+        "mobility": 58,
+        "control": 50,
+        "precision": 52
+      },
+      "attachments": {
+        "unlocks": []
+      }
+    },
+    {
+      "id": "m277",
+      "name": "M277",
+      "category": "Carbine",
+      "unlockLevel": 25,
+      "stats": {
+        "damage": {
+          "base": 22,
+          "minDamage": 22,
+          "headshotMultiplier": 1.34,
+          "dropoffStart": 25,
+          "dropoffEnd": 75
+        },
+        "bulletsToKill": {
+          "0m": 4,
+          "20m": 4,
+          "35m": 4,
+          "75m": 4
+        },
+        "timeToKill": {
+          "0m": 250,
+          "20m": 283,
+          "35m": 308,
+          "75m": 375
+        },
+        "rateOfFire": 720,
+        "magazineSize": 25,
+        "reloadTime": {
+          "tactical": 2.0,
+          "empty": 2.7
+        },
+        "bulletVelocity": 599,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical",
+        "accuracy": {
+          "burst": 0.52,
+          "closeQuarters": 0.72,
+          "longRange": 0.38
+        },
+        "mobility": 58,
+        "control": 45,
+        "precision": 48
+      },
+      "attachments": {
+        "unlocks": []
+      }
+    },
+    {
+      "id": "sl9",
+      "name": "SL9",
+      "category": "SMG",
+      "unlockLevel": 28,
+      "stats": {
+        "damage": {
+          "base": 22,
+          "minDamage": 13,
+          "headshotMultiplier": 1.34,
+          "dropoffStart": 6,
+          "dropoffEnd": 32
+        },
+        "bulletsToKill": {
+          "0m": 4,
+          "20m": 5,
+          "35m": 6,
+          "75m": 7
+        },
+        "timeToKill": {
+          "0m": 267,
+          "20m": 395,
+          "35m": 513,
+          "75m": 680
+        },
+        "rateOfFire": 675,
+        "magazineSize": 30,
+        "reloadTime": {
+          "tactical": 1.9,
+          "empty": 2.5
+        },
+        "bulletVelocity": 510,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical",
+        "accuracy": {
+          "burst": 1.00,
+          "closeQuarters": 1.00,
+          "longRange": 1.00
+        },
+        "mobility": 62,
+        "control": 65,
+        "precision": 68
+      },
+      "attachments": {
+        "unlocks": []
+      }
+    },
+    {
+      "id": "usg90",
+      "name": "USG-90",
+      "category": "SMG",
+      "unlockLevel": 32,
+      "stats": {
+        "damage": {
+          "base": 18,
+          "minDamage": 14,
+          "headshotMultiplier": 1.34,
+          "dropoffStart": 8,
+          "dropoffEnd": 40
+        },
+        "bulletsToKill": {
+          "0m": 5,
+          "20m": 6,
+          "35m": 7,
+          "75m": 7
+        },
+        "timeToKill": {
+          "0m": 267,
+          "20m": 368,
+          "35m": 461,
+          "75m": 532
+        },
+        "rateOfFire": 900,
+        "magazineSize": 50,
+        "reloadTime": {
+          "tactical": 2.3,
+          "empty": 3.0
+        },
+        "bulletVelocity": 570,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical",
+        "accuracy": {
+          "burst": 0.85,
+          "closeQuarters": 0.93,
+          "longRange": 0.78
+        },
+        "mobility": 60,
+        "control": 58,
+        "precision": 55
+      },
+      "attachments": {
+        "unlocks": []
+      }
+    },
+    {
+      "id": "qbz",
+      "name": "QBZ-192",
+      "category": "Carbine",
+      "unlockLevel": 35,
+      "stats": {
+        "damage": {
+          "base": 22,
+          "minDamage": 15,
+          "headshotMultiplier": 1.34,
+          "dropoffStart": 10,
+          "dropoffEnd": 45
+        },
+        "bulletsToKill": {
+          "0m": 4,
+          "20m": 5,
+          "35m": 6,
+          "75m": 6
+        },
+        "timeToKill": {
+          "0m": 233,
+          "20m": 342,
+          "35m": 443,
+          "75m": 506
+        },
+        "rateOfFire": 771,
+        "magazineSize": 30,
+        "reloadTime": {
+          "tactical": 2.1,
+          "empty": 2.8
+        },
+        "bulletVelocity": 644,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical",
+        "accuracy": {
+          "burst": 0.65,
+          "closeQuarters": 0.81,
+          "longRange": 0.53
+        },
+        "mobility": 56,
+        "control": 52,
+        "precision": 55
+      },
+      "attachments": {
+        "unlocks": []
+      }
+    },
+    {
+      "id": "umg40",
+      "name": "UMG-40",
+      "category": "SMG",
+      "unlockLevel": 38,
+      "stats": {
+        "damage": {
+          "base": 22,
+          "minDamage": 15,
+          "headshotMultiplier": 1.34,
+          "dropoffStart": 8,
+          "dropoffEnd": 38
+        },
+        "bulletsToKill": {
+          "0m": 4,
+          "20m": 5,
+          "35m": 6,
+          "75m": 6
+        },
+        "timeToKill": {
+          "0m": 283,
+          "20m": 419,
+          "35m": 544,
+          "75m": 626
+        },
+        "rateOfFire": 635,
+        "magazineSize": 30,
+        "reloadTime": {
+          "tactical": 2.0,
+          "empty": 2.6
+        },
+        "bulletVelocity": 488,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical",
+        "accuracy": {
+          "burst": 0.94,
+          "closeQuarters": 0.97,
+          "longRange": 0.92
+        },
+        "mobility": 64,
+        "control": 62,
+        "precision": 60
+      },
+      "attachments": {
+        "unlocks": []
+      }
+    },
+    {
+      "id": "ak205",
+      "name": "AK-205",
+      "category": "Carbine",
+      "unlockLevel": 42,
+      "stats": {
+        "damage": {
+          "base": 18,
+          "minDamage": 14,
+          "headshotMultiplier": 1.34,
+          "dropoffStart": 12,
+          "dropoffEnd": 50
+        },
+        "bulletsToKill": {
+          "0m": 5,
+          "20m": 6,
+          "35m": 7,
+          "75m": 7
+        },
+        "timeToKill": {
+          "0m": 333,
+          "20m": 444,
+          "35m": 547,
+          "75m": 602
+        },
+        "rateOfFire": 720,
+        "magazineSize": 30,
+        "reloadTime": {
+          "tactical": 2.0,
+          "empty": 2.7
+        },
+        "bulletVelocity": 737,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical-right",
+        "accuracy": {
+          "burst": 1.00,
+          "closeQuarters": 1.00,
+          "longRange": 1.00
+        },
+        "mobility": 55,
+        "control": 70,
+        "precision": 72
+      },
+      "attachments": {
+        "unlocks": []
+      }
+    },
+    {
+      "id": "m2010esr",
+      "name": "M2010 ESR",
+      "category": "Sniper Rifle",
+      "unlockLevel": 1,
+      "stats": {
+        "damage": {
+          "base": 100,
+          "minDamage": 75,
+          "headshotMultiplier": 1.75,
+          "dropoffStart": 50,
+          "dropoffEnd": 150
+        },
+        "bulletsToKill": {
+          "0m": 1,
+          "20m": 1,
+          "35m": 1,
+          "75m": 2
+        },
+        "timeToKill": {
+          "0m": 0,
+          "20m": 0,
+          "35m": 0,
+          "75m": 1395
+        },
+        "rateOfFire": 43,
+        "magazineSize": 5,
+        "reloadTime": {
+          "tactical": 3.5,
+          "empty": 4.5
+        },
+        "bulletVelocity": 850,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical",
+        "accuracy": {
+          "burst": 1.00,
+          "closeQuarters": 1.00,
+          "longRange": 1.00
+        },
+        "mobility": 35,
+        "control": 40,
+        "precision": 100
+      },
+      "attachments": {
+        "unlocks": []
+      }
+    },
+    {
+      "id": "psr",
+      "name": "PSR",
+      "category": "Sniper Rifle",
+      "unlockLevel": 20,
+      "stats": {
+        "damage": {
+          "base": 95,
+          "minDamage": 70,
+          "headshotMultiplier": 1.75,
+          "dropoffStart": 40,
+          "dropoffEnd": 120
+        },
+        "bulletsToKill": {
+          "0m": 1,
+          "20m": 1,
+          "35m": 1,
+          "75m": 2
+        },
+        "timeToKill": {
+          "0m": 0,
+          "20m": 0,
+          "35m": 0,
+          "75m": 1200
+        },
+        "rateOfFire": 50,
+        "magazineSize": 7,
+        "reloadTime": {
+          "tactical": 3.2,
+          "empty": 4.0
+        },
+        "bulletVelocity": 820,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical",
+        "accuracy": {
+          "burst": 1.00,
+          "closeQuarters": 1.00,
+          "longRange": 1.00
+        },
+        "mobility": 38,
+        "control": 42,
+        "precision": 98
+      },
+      "attachments": {
+        "unlocks": []
+      }
+    },
+    {
+      "id": "sv98",
+      "name": "SV-98",
+      "category": "Sniper Rifle",
+      "unlockLevel": 35,
+      "stats": {
+        "damage": {
+          "base": 90,
+          "minDamage": 65,
+          "headshotMultiplier": 1.75,
+          "dropoffStart": 35,
+          "dropoffEnd": 100
+        },
+        "bulletsToKill": {
+          "0m": 1,
+          "20m": 1,
+          "35m": 2,
+          "75m": 2
+        },
+        "timeToKill": {
+          "0m": 0,
+          "20m": 0,
+          "35m": 1000,
+          "75m": 1000
+        },
+        "rateOfFire": 60,
+        "magazineSize": 10,
+        "reloadTime": {
+          "tactical": 2.8,
+          "empty": 3.5
+        },
+        "bulletVelocity": 780,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical",
+        "accuracy": {
+          "burst": 1.00,
+          "closeQuarters": 1.00,
+          "longRange": 1.00
+        },
+        "mobility": 40,
+        "control": 45,
+        "precision": 95
+      },
+      "attachments": {
+        "unlocks": []
+      }
+    },
+    {
+      "id": "m39emr",
+      "name": "M39 EMR",
+      "category": "DMR",
+      "unlockLevel": 10,
+      "stats": {
+        "damage": {
+          "base": 45,
+          "minDamage": 35,
+          "headshotMultiplier": 1.50,
+          "dropoffStart": 20,
+          "dropoffEnd": 80
+        },
+        "bulletsToKill": {
+          "0m": 2,
+          "20m": 2,
+          "35m": 3,
+          "75m": 3
+        },
+        "timeToKill": {
+          "0m": "TBD",
+          "20m": "TBD",
+          "35m": "TBD",
+          "75m": "TBD"
+        },
+        "rateOfFire": 260,
+        "magazineSize": 20,
+        "reloadTime": {
+          "tactical": 2.5,
+          "empty": 3.2
+        },
+        "bulletVelocity": 700,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical",
+        "accuracy": {
+          "burst": "TBD",
+          "closeQuarters": "TBD",
+          "longRange": "TBD"
+        },
+        "mobility": 45,
+        "control": 55,
+        "precision": 75
+      },
+      "attachments": {
+        "unlocks": []
+      }
+    },
+    {
+      "id": "svk86",
+      "name": "SVK-8.6",
+      "category": "DMR",
+      "unlockLevel": 22,
+      "stats": {
+        "damage": {
+          "base": 50,
+          "minDamage": 38,
+          "headshotMultiplier": 1.50,
+          "dropoffStart": 25,
+          "dropoffEnd": 90
+        },
+        "bulletsToKill": {
+          "0m": 2,
+          "20m": 2,
+          "35m": 2,
+          "75m": 3
+        },
+        "timeToKill": {
+          "0m": "TBD",
+          "20m": "TBD",
+          "35m": "TBD",
+          "75m": "TBD"
+        },
+        "rateOfFire": 220,
+        "magazineSize": 15,
+        "reloadTime": {
+          "tactical": 2.6,
+          "empty": 3.4
+        },
+        "bulletVelocity": 750,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical",
+        "accuracy": {
+          "burst": "TBD",
+          "closeQuarters": "TBD",
+          "longRange": "TBD"
+        },
+        "mobility": 42,
+        "control": 50,
+        "precision": 80
+      },
+      "attachments": {
+        "unlocks": []
+      }
+    },
+    {
+      "id": "svdm",
+      "name": "SVDM",
+      "category": "DMR",
+      "unlockLevel": 30,
+      "stats": {
+        "damage": {
+          "base": 48,
+          "minDamage": 36,
+          "headshotMultiplier": 1.50,
+          "dropoffStart": 22,
+          "dropoffEnd": 85
+        },
+        "bulletsToKill": {
+          "0m": 2,
+          "20m": 2,
+          "35m": 3,
+          "75m": 3
+        },
+        "timeToKill": {
+          "0m": "TBD",
+          "20m": "TBD",
+          "35m": "TBD",
+          "75m": "TBD"
+        },
+        "rateOfFire": 280,
+        "magazineSize": 10,
+        "reloadTime": {
+          "tactical": 2.3,
+          "empty": 3.0
+        },
+        "bulletVelocity": 720,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical",
+        "accuracy": {
+          "burst": "TBD",
+          "closeQuarters": "TBD",
+          "longRange": "TBD"
+        },
+        "mobility": 48,
+        "control": 52,
+        "precision": 78
+      },
+      "attachments": {
+        "unlocks": []
+      }
+    },
+    {
+      "id": "lmr27",
+      "name": "LMR27",
+      "category": "DMR",
+      "unlockLevel": 40,
+      "stats": {
+        "damage": {
+          "base": 42,
+          "minDamage": 32,
+          "headshotMultiplier": 1.50,
+          "dropoffStart": 18,
+          "dropoffEnd": 75
+        },
+        "bulletsToKill": {
+          "0m": 2,
+          "20m": 3,
+          "35m": 3,
+          "75m": 3
+        },
+        "timeToKill": {
+          "0m": "TBD",
+          "20m": "TBD",
+          "35m": "TBD",
+          "75m": "TBD"
+        },
+        "rateOfFire": 320,
+        "magazineSize": 20,
+        "reloadTime": {
+          "tactical": 2.4,
+          "empty": 3.1
+        },
+        "bulletVelocity": 680,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical",
+        "accuracy": {
+          "burst": "TBD",
+          "closeQuarters": "TBD",
+          "longRange": "TBD"
+        },
+        "mobility": 50,
+        "control": 58,
+        "precision": 72
+      },
+      "attachments": {
+        "unlocks": []
+      }
+    },
+    {
+      "id": "m87a1",
+      "name": "M87A1",
+      "category": "Shotgun",
+      "unlockLevel": 1,
+      "stats": {
+        "damage": {
+          "base": 100,
+          "minDamage": 20,
+          "headshotMultiplier": 1.25,
+          "dropoffStart": 5,
+          "dropoffEnd": 20
+        },
+        "bulletsToKill": {
+          "0m": 1,
+          "20m": 2,
+          "35m": "TBD",
+          "75m": "TBD"
+        },
+        "timeToKill": {
+          "0m": 0,
+          "20m": "TBD",
+          "35m": "TBD",
+          "75m": "TBD"
+        },
+        "rateOfFire": 78,
+        "magazineSize": 7,
+        "reloadTime": {
+          "tactical": "TBD",
+          "empty": "TBD"
+        },
+        "bulletVelocity": 350,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical",
+        "accuracy": {
+          "burst": "TBD",
+          "closeQuarters": "TBD",
+          "longRange": "TBD"
+        },
+        "mobility": 55,
+        "control": 35,
+        "precision": 30
+      },
+      "attachments": {
+        "unlocks": []
+      }
+    },
+    {
+      "id": "m1014",
+      "name": "M1014",
+      "category": "Shotgun",
+      "unlockLevel": 42,
+      "stats": {
+        "damage": {
+          "base": 85,
+          "minDamage": 18,
+          "headshotMultiplier": 1.25,
+          "dropoffStart": 5,
+          "dropoffEnd": 18
+        },
+        "bulletsToKill": {
+          "0m": 1,
+          "20m": "TBD",
+          "35m": "TBD",
+          "75m": "TBD"
+        },
+        "timeToKill": {
+          "0m": 0,
+          "20m": "TBD",
+          "35m": "TBD",
+          "75m": "TBD"
+        },
+        "rateOfFire": 180,
+        "magazineSize": 7,
+        "reloadTime": {
+          "tactical": "TBD",
+          "empty": "TBD"
+        },
+        "bulletVelocity": 340,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical",
+        "accuracy": {
+          "burst": "TBD",
+          "closeQuarters": "TBD",
+          "longRange": "TBD"
+        },
+        "mobility": 58,
+        "control": 38,
+        "precision": 28
+      },
+      "attachments": {
+        "unlocks": []
+      }
+    },
+    {
+      "id": "185ksk",
+      "name": "18.5KS-K",
+      "category": "Shotgun",
+      "unlockLevel": 25,
+      "stats": {
+        "damage": {
+          "base": 90,
+          "minDamage": 20,
+          "headshotMultiplier": 1.25,
+          "dropoffStart": 5,
+          "dropoffEnd": 22
+        },
+        "bulletsToKill": {
+          "0m": 1,
+          "20m": "TBD",
+          "35m": "TBD",
+          "75m": "TBD"
+        },
+        "timeToKill": {
+          "0m": 0,
+          "20m": "TBD",
+          "35m": "TBD",
+          "75m": "TBD"
+        },
+        "rateOfFire": 100,
+        "magazineSize": 6,
+        "reloadTime": {
+          "tactical": "TBD",
+          "empty": "TBD"
+        },
+        "bulletVelocity": 360,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical",
+        "accuracy": {
+          "burst": "TBD",
+          "closeQuarters": "TBD",
+          "longRange": "TBD"
+        },
+        "mobility": 52,
+        "control": 32,
+        "precision": 32
+      },
+      "attachments": {
+        "unlocks": []
+      }
+    },
+    {
+      "id": "p18",
+      "name": "P18",
+      "category": "Pistol",
+      "unlockLevel": 1,
+      "stats": {
+        "damage": {
+          "base": 25,
+          "minDamage": 15,
+          "headshotMultiplier": 1.34,
+          "dropoffStart": 5,
+          "dropoffEnd": 25
+        },
+        "bulletsToKill": {
+          "0m": 4,
+          "20m": 5,
+          "35m": "TBD",
+          "75m": "TBD"
+        },
+        "timeToKill": {
+          "0m": "TBD",
+          "20m": "TBD",
+          "35m": "TBD",
+          "75m": "TBD"
+        },
+        "rateOfFire": 400,
+        "magazineSize": 17,
+        "reloadTime": {
+          "tactical": 1.2,
+          "empty": 1.6
+        },
+        "bulletVelocity": 380,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical",
+        "accuracy": {
+          "burst": "TBD",
+          "closeQuarters": "TBD",
+          "longRange": "TBD"
+        },
+        "mobility": 80,
+        "control": 55,
+        "precision": 50
+      },
+      "attachments": {
+        "unlocks": []
+      }
+    },
+    {
+      "id": "m45a1",
+      "name": "M45A1",
+      "category": "Pistol",
+      "unlockLevel": 15,
+      "stats": {
+        "damage": {
+          "base": 35,
+          "minDamage": 22,
+          "headshotMultiplier": 1.34,
+          "dropoffStart": 8,
+          "dropoffEnd": 30
+        },
+        "bulletsToKill": {
+          "0m": 3,
+          "20m": 4,
+          "35m": "TBD",
+          "75m": "TBD"
+        },
+        "timeToKill": {
+          "0m": "TBD",
+          "20m": "TBD",
+          "35m": "TBD",
+          "75m": "TBD"
+        },
+        "rateOfFire": 300,
+        "magazineSize": 8,
+        "reloadTime": {
+          "tactical": 1.0,
+          "empty": 1.4
+        },
+        "bulletVelocity": 400,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical",
+        "accuracy": {
+          "burst": "TBD",
+          "closeQuarters": "TBD",
+          "longRange": "TBD"
+        },
+        "mobility": 82,
+        "control": 48,
+        "precision": 55
+      },
+      "attachments": {
+        "unlocks": []
+      }
+    },
+    {
+      "id": "m44",
+      "name": "M44",
+      "category": "Pistol",
+      "unlockLevel": 30,
+      "stats": {
+        "damage": {
+          "base": 60,
+          "minDamage": 40,
+          "headshotMultiplier": 1.50,
+          "dropoffStart": 10,
+          "dropoffEnd": 40
+        },
+        "bulletsToKill": {
+          "0m": 2,
+          "20m": 2,
+          "35m": 3,
+          "75m": "TBD"
+        },
+        "timeToKill": {
+          "0m": "TBD",
+          "20m": "TBD",
+          "35m": "TBD",
+          "75m": "TBD"
+        },
+        "rateOfFire": 150,
+        "magazineSize": 6,
+        "reloadTime": {
+          "tactical": 2.0,
+          "empty": 2.8
+        },
+        "bulletVelocity": 450,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical",
+        "accuracy": {
+          "burst": "TBD",
+          "closeQuarters": "TBD",
+          "longRange": "TBD"
+        },
+        "mobility": 78,
+        "control": 35,
+        "precision": 60
+      },
+      "attachments": {
+        "unlocks": []
+      }
+    },
+    {
+      "id": "es57",
+      "name": "ES 5.7",
+      "category": "Pistol",
+      "unlockLevel": 22,
+      "stats": {
+        "damage": {
+          "base": 20,
+          "minDamage": 13,
+          "headshotMultiplier": 1.34,
+          "dropoffStart": 5,
+          "dropoffEnd": 22
+        },
+        "bulletsToKill": {
+          "0m": 5,
+          "20m": 6,
+          "35m": "TBD",
+          "75m": "TBD"
+        },
+        "timeToKill": {
+          "0m": "TBD",
+          "20m": "TBD",
+          "35m": "TBD",
+          "75m": "TBD"
+        },
+        "rateOfFire": 450,
+        "magazineSize": 20,
+        "reloadTime": {
+          "tactical": 1.3,
+          "empty": 1.7
+        },
+        "bulletVelocity": 420,
+        "adsTime": "TBD",
+        "recoilDirection": "vertical",
+        "accuracy": {
+          "burst": "TBD",
+          "closeQuarters": "TBD",
+          "longRange": "TBD"
+        },
+        "mobility": 85,
+        "control": 60,
+        "precision": 52
+      },
+      "attachments": {
+        "unlocks": []
+      }
+    }
+  ]
+}

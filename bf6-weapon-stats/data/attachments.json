@@ -1,0 +1,465 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "lastUpdated": "2026-02-03",
+    "dataSource": "Compiled from community sources",
+    "notes": "Pick 100 system - total attachment points cannot exceed 100"
+  },
+  "maxPoints": 100,
+  "attachmentSlots": ["optic", "muzzle", "barrel", "underbarrel", "magazine", "ammunition", "laser"],
+  "attachments": {
+    "optic": [
+      {
+        "id": "iron_sights",
+        "name": "Iron Sights",
+        "pointCost": 0,
+        "description": "Default iron sights",
+        "statModifiers": {}
+      },
+      {
+        "id": "red_dot",
+        "name": "Red Dot Sight",
+        "pointCost": 10,
+        "description": "1x red dot optic for quick target acquisition",
+        "statModifiers": {
+          "adsTime": 5
+        }
+      },
+      {
+        "id": "holographic",
+        "name": "Holographic Sight",
+        "pointCost": 12,
+        "description": "1x holographic sight with larger reticle window",
+        "statModifiers": {
+          "adsTime": 8
+        }
+      },
+      {
+        "id": "2x_scope",
+        "name": "2x Scope",
+        "pointCost": 15,
+        "description": "Low magnification scope for medium range",
+        "statModifiers": {
+          "adsTime": 15,
+          "precision": 5
+        }
+      },
+      {
+        "id": "3x_scope",
+        "name": "3x Scope",
+        "pointCost": 18,
+        "description": "Medium magnification scope",
+        "statModifiers": {
+          "adsTime": 22,
+          "precision": 8
+        }
+      },
+      {
+        "id": "4x_scope",
+        "name": "4x Scope",
+        "pointCost": 22,
+        "description": "High magnification scope for long range",
+        "statModifiers": {
+          "adsTime": 30,
+          "precision": 12,
+          "mobility": -5
+        }
+      },
+      {
+        "id": "6x_scope",
+        "name": "6x Scope",
+        "pointCost": 28,
+        "description": "Sniper scope for extreme range",
+        "statModifiers": {
+          "adsTime": 45,
+          "precision": 18,
+          "mobility": -10
+        }
+      },
+      {
+        "id": "8x_scope",
+        "name": "8x Scope",
+        "pointCost": 35,
+        "description": "Long range sniper scope",
+        "statModifiers": {
+          "adsTime": 55,
+          "precision": 22,
+          "mobility": -15
+        }
+      }
+    ],
+    "muzzle": [
+      {
+        "id": "flash_hider",
+        "name": "Flash Hider",
+        "pointCost": 12,
+        "description": "Reduces muzzle flash, keeps you off minimap when firing",
+        "statModifiers": {
+          "visibility": -50
+        }
+      },
+      {
+        "id": "compensator",
+        "name": "Compensator",
+        "pointCost": 20,
+        "description": "Reduces horizontal recoil",
+        "statModifiers": {
+          "control": 8,
+          "horizontalRecoil": -15
+        }
+      },
+      {
+        "id": "compensated_brake",
+        "name": "Compensated Brake",
+        "pointCost": 20,
+        "description": "Balanced recoil reduction",
+        "statModifiers": {
+          "control": 10,
+          "verticalRecoil": -10,
+          "horizontalRecoil": -10
+        }
+      },
+      {
+        "id": "muzzle_brake",
+        "name": "Muzzle Brake",
+        "pointCost": 18,
+        "description": "Reduces vertical recoil",
+        "statModifiers": {
+          "control": 6,
+          "verticalRecoil": -12
+        }
+      },
+      {
+        "id": "standard_suppressor",
+        "name": "Standard Suppressor",
+        "pointCost": 25,
+        "description": "Reduces sound and keeps you off minimap. Slight velocity penalty.",
+        "statModifiers": {
+          "bulletVelocity": -15,
+          "visibility": -80,
+          "minimapRange": -85
+        }
+      },
+      {
+        "id": "heavy_suppressor",
+        "name": "Heavy Suppressor",
+        "pointCost": 30,
+        "description": "Maximum sound suppression with significant velocity penalty",
+        "statModifiers": {
+          "bulletVelocity": -25,
+          "visibility": -100,
+          "minimapRange": -100,
+          "damage": -5
+        }
+      },
+      {
+        "id": "lightweight_suppressor",
+        "name": "Lightweight Suppressor",
+        "pointCost": 18,
+        "description": "Minimal suppression with less penalty",
+        "statModifiers": {
+          "bulletVelocity": -8,
+          "visibility": -50,
+          "minimapRange": -50
+        }
+      }
+    ],
+    "barrel": [
+      {
+        "id": "short_barrel",
+        "name": "Short Barrel",
+        "pointCost": 15,
+        "description": "Improves mobility and ADS speed at cost of velocity",
+        "statModifiers": {
+          "mobility": 8,
+          "adsTime": -10,
+          "bulletVelocity": -12,
+          "damageDropoffStart": -10
+        }
+      },
+      {
+        "id": "standard_barrel",
+        "name": "Standard Barrel",
+        "pointCost": 0,
+        "description": "Default barrel configuration",
+        "statModifiers": {}
+      },
+      {
+        "id": "extended_barrel",
+        "name": "Extended Barrel",
+        "pointCost": 30,
+        "description": "Increases bullet velocity and effective range",
+        "statModifiers": {
+          "bulletVelocity": 15,
+          "damageDropoffStart": 15,
+          "damageDropoffEnd": 15,
+          "mobility": -5,
+          "adsTime": 8
+        }
+      },
+      {
+        "id": "heavy_barrel",
+        "name": "Heavy Barrel",
+        "pointCost": 35,
+        "description": "Maximum velocity and accuracy at cost of handling",
+        "statModifiers": {
+          "bulletVelocity": 20,
+          "precision": 10,
+          "damageDropoffStart": 20,
+          "mobility": -10,
+          "adsTime": 15,
+          "control": -5
+        }
+      }
+    ],
+    "underbarrel": [
+      {
+        "id": "vertical_grip",
+        "name": "Vertical Grip",
+        "pointCost": 35,
+        "description": "Maximum vertical recoil reduction",
+        "statModifiers": {
+          "control": 15,
+          "verticalRecoil": -20,
+          "adsTime": 5
+        }
+      },
+      {
+        "id": "angled_grip",
+        "name": "Angled Grip",
+        "pointCost": 28,
+        "description": "Balanced grip improving ADS speed and some recoil control",
+        "statModifiers": {
+          "control": 8,
+          "verticalRecoil": -10,
+          "adsTime": -12
+        }
+      },
+      {
+        "id": "stubby_grip",
+        "name": "Stubby Grip",
+        "pointCost": 30,
+        "description": "Reduces recoil and improves accuracy during sustained fire",
+        "statModifiers": {
+          "control": 12,
+          "precision": 8,
+          "verticalRecoil": -15
+        }
+      },
+      {
+        "id": "low_profile_stubby",
+        "name": "Low Profile Stubby",
+        "pointCost": 45,
+        "description": "Premium grip with best overall handling",
+        "statModifiers": {
+          "control": 10,
+          "precision": 5,
+          "verticalRecoil": -12,
+          "adsTime": -8
+        }
+      },
+      {
+        "id": "6h64_vertical",
+        "name": "6H64 Vertical Grip",
+        "pointCost": 22,
+        "description": "Budget vertical grip option",
+        "statModifiers": {
+          "control": 10,
+          "verticalRecoil": -12
+        }
+      },
+      {
+        "id": "bipod",
+        "name": "Bipod",
+        "pointCost": 20,
+        "description": "Eliminates recoil when deployed prone or on cover",
+        "statModifiers": {
+          "deployedRecoil": -90,
+          "deployedPrecision": 30,
+          "mobility": -5
+        }
+      }
+    ],
+    "magazine": [
+      {
+        "id": "standard_mag",
+        "name": "Standard Magazine",
+        "pointCost": 0,
+        "description": "Default magazine",
+        "statModifiers": {}
+      },
+      {
+        "id": "extended_mag",
+        "name": "Extended Magazine",
+        "pointCost": 25,
+        "description": "Increases magazine capacity by 50%",
+        "statModifiers": {
+          "magazineSize": 50,
+          "reloadTime": 15,
+          "mobility": -3
+        }
+      },
+      {
+        "id": "drum_mag",
+        "name": "Drum Magazine",
+        "pointCost": 40,
+        "description": "Doubles magazine capacity",
+        "statModifiers": {
+          "magazineSize": 100,
+          "reloadTime": 35,
+          "mobility": -8,
+          "adsTime": 10
+        }
+      },
+      {
+        "id": "fast_mag",
+        "name": "Fast Magazine",
+        "pointCost": 20,
+        "description": "Faster reload speed",
+        "statModifiers": {
+          "reloadTime": -20
+        }
+      },
+      {
+        "id": "extended_fast_mag",
+        "name": "Extended Fast Magazine",
+        "pointCost": 35,
+        "description": "Larger capacity with faster reload",
+        "statModifiers": {
+          "magazineSize": 30,
+          "reloadTime": -10,
+          "mobility": -2
+        }
+      }
+    ],
+    "ammunition": [
+      {
+        "id": "standard_ammo",
+        "name": "Standard Ammunition",
+        "pointCost": 0,
+        "description": "Default ammunition",
+        "statModifiers": {}
+      },
+      {
+        "id": "soft_point",
+        "name": "Soft Point Rounds",
+        "pointCost": 16,
+        "description": "Increased headshot damage multiplier",
+        "statModifiers": {
+          "headshotMultiplier": 15,
+          "bulletVelocity": -5
+        }
+      },
+      {
+        "id": "hollow_point",
+        "name": "Hollow Point Rounds",
+        "pointCost": 20,
+        "description": "Maximum headshot damage, reduced penetration",
+        "statModifiers": {
+          "headshotMultiplier": 25,
+          "bulletVelocity": -8,
+          "penetration": -50
+        }
+      },
+      {
+        "id": "armor_piercing",
+        "name": "Armor Piercing Rounds",
+        "pointCost": 18,
+        "description": "Better damage against armored targets and vehicles",
+        "statModifiers": {
+          "armorDamage": 25,
+          "vehicleDamage": 15
+        }
+      },
+      {
+        "id": "high_velocity",
+        "name": "High Velocity Rounds",
+        "pointCost": 22,
+        "description": "Faster bullet travel time",
+        "statModifiers": {
+          "bulletVelocity": 20,
+          "control": -5
+        }
+      },
+      {
+        "id": "subsonic",
+        "name": "Subsonic Rounds",
+        "pointCost": 15,
+        "description": "Quieter shots, works well with suppressors",
+        "statModifiers": {
+          "bulletVelocity": -20,
+          "visibility": -30,
+          "damage": -8
+        }
+      }
+    ],
+    "laser": [
+      {
+        "id": "no_laser",
+        "name": "No Laser",
+        "pointCost": 0,
+        "description": "No laser attachment",
+        "statModifiers": {}
+      },
+      {
+        "id": "5mw_laser",
+        "name": "5mW Green Laser",
+        "pointCost": 12,
+        "description": "Improves hipfire accuracy, visible to enemies",
+        "statModifiers": {
+          "hipfire": 15,
+          "visibility": 20
+        }
+      },
+      {
+        "id": "50mw_blue_laser",
+        "name": "50mW Blue Laser",
+        "pointCost": 20,
+        "description": "Best hipfire and ADS accuracy improvement, highly visible",
+        "statModifiers": {
+          "hipfire": 25,
+          "adsAccuracy": 10,
+          "visibility": 40
+        }
+      },
+      {
+        "id": "ir_laser",
+        "name": "IR Laser",
+        "pointCost": 15,
+        "description": "Invisible laser, moderate hipfire improvement",
+        "statModifiers": {
+          "hipfire": 10
+        }
+      },
+      {
+        "id": "tac_laser",
+        "name": "Tactical Laser",
+        "pointCost": 18,
+        "description": "Good ADS speed and accuracy boost",
+        "statModifiers": {
+          "adsTime": -10,
+          "adsAccuracy": 8,
+          "visibility": 15
+        }
+      }
+    ]
+  },
+  "categoryRestrictions": {
+    "Sniper Rifle": {
+      "excludedSlots": [],
+      "requiredSlots": ["optic"]
+    },
+    "Shotgun": {
+      "excludedSlots": ["ammunition"],
+      "excludedAttachments": ["extended_barrel", "heavy_barrel"]
+    },
+    "Pistol": {
+      "excludedSlots": ["underbarrel", "barrel"],
+      "maxPoints": 50
+    },
+    "LMG": {
+      "excludedAttachments": ["short_barrel"],
+      "bonusSlots": ["bipod"]
+    }
+  }
+}
